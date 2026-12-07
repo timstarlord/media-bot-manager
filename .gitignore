@@ -1,0 +1,23 @@
+# Сборка
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Данные и экспорты
+*.csv
+queue.json
+*.log
+
+# Система
+.DS_Store
+Thumbs.db
